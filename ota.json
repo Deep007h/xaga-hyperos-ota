@@ -1,7 +1,7 @@
 {
-  "version": "v1.2",
-  "version_code": 120,
-  "title": "Xiaomi HyperOS 3 v1.2 (Final) for Redmi K50i / POCO X4 GT",
+  "version": "v1",
+  "version_code": 100,
+  "title": "HyperOS 3 v1",
   "codename": "xaga",
   "maintainer": "deep007h",
   "size": 0,
@@ -9,5 +9,5 @@
   "url": "",
   "sha256": "",
   "date": "2026-12-08",
-  "changelog": "HyperOS 3 v1.2 (deep007h)\n- Built-in Virtual A/B GitHub System Updater (/system_ext/priv-app/Updater/Updater.apk)\n- Signed A/B payload.bin verification via /system/etc/security/otacerts.zip\n- Full multilingual overlay suite (48 Hyper3Lang RRO overlays)\n- 144Hz SurfaceFlinger frame budget & refresh rate tuning\n- ART cortex-a76 ISA tuning, 8-thread all-core dex2oat & USAP pool\n- WallpaperOS3 / ThemeManager permission fixes & background daemon/bloat cleanup"
+  "changelog": "HyperOS 3 v1 (deep007h)\n- Built-in Virtual A/B GitHub System Updater (/system_ext/priv-app/Updater/Updater.apk)\n- Signed A/B payload.bin verification via /system/etc/security/otacerts.zip\n- Full multilingual overlay suite (48 Hyper3Lang RRO overlays)\n- 144Hz SurfaceFlinger frame budget & refresh rate tuning\n- ART cortex-a76 ISA tuning, 8-thread all-core dex2oat & USAP pool\n- WallpaperOS3 / ThemeManager permission fixes & background daemon/bloat cleanup"
 }
