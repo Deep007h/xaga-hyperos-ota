@@ -1,13 +1,13 @@
 {
-  "version": "v1.2.1",
-  "version_code": 121,
-  "title": "HyperOS 3 v1.2.1 OTA Engine Test",
+  "version": "v1.2",
+  "version_code": 120,
+  "title": "Xiaomi HyperOS 3 v1.2 (Final) for Redmi K50i / POCO X4 GT",
   "codename": "xaga",
   "maintainer": "Deep007h",
-  "size": 22755,
-  "filename": "HyperOS3_v1.2.1_xaga_OTA.zip",
-  "sha256": "1bfd998a0b8f1033c78c0bd6facf252e455f30a6043a9a7e0a0beebb3383b79f",
+  "size": 0,
+  "filename": "",
+  "url": "",
+  "sha256": "",
   "date": "2026-12-08",
-  "changelog": "Verification release for GitHub Virtual A/B OTA downloader and payload parser.",
-  "url": "https://github.com/Deep007h/xaga-hyperos-ota/releases/download/v1.2.1/HyperOS3_v1.2.1_xaga_OTA.zip"
+  "changelog": "HyperOS 3 v1.2 Baseline\n- Built-in Virtual A/B GitHub System Updater (/system_ext/priv-app/Updater/Updater.apk)\n- Signed A/B payload.bin verification via /system/etc/security/otacerts.zip\n- WallpaperOS3 & ThemeManager permissions fixed, 144Hz SF duration tuning, ART cortex-a76, USAP enabled\n- Background logging/telemetry daemons disabled & bloatware cleaned"
 }
