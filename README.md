@@ -9,7 +9,7 @@
 [![Device](https://img.shields.io/badge/Device-Redmi%20K50i%20%2F%20POCO%20X4%20GT-2D68FF?style=for-the-badge&logo=xiaomi&logoColor=white)](https://github.com/Deep007h/xaga-hyperos-ota)
 [![Maintainer](https://img.shields.io/badge/Maintainer-deep007h-10B981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Deep007h)
 [![Android](https://img.shields.io/badge/Android-15%20(SDK%2035)-3DDC84?style=for-the-badge&logo=android&logoColor=black)](https://github.com/Deep007h/xaga-hyperos-ota)
-[![HyperOS](https://img.shields.io/badge/HyperOS-3.0%20%7C%20v1.2-7C3AED?style=for-the-badge)](https://github.com/Deep007h/xaga-hyperos-ota)
+[![HyperOS](https://img.shields.io/badge/HyperOS-3.0%20%7C%20v1-7C3AED?style=for-the-badge)](https://github.com/Deep007h/xaga-hyperos-ota)
 [![OTA](https://img.shields.io/badge/OTA-Virtual%20A%2FB%20UpdateEngine-0EA5E9?style=for-the-badge)](https://github.com/Deep007h/xaga-hyperos-ota)
 
 Official Over-The-Air (OTA) update feed and build documentation for the customized **Xiaomi HyperOS 3** ROM (`OS3.0.3.0.VLHCNXM`) maintained by **deep007h**.
@@ -46,7 +46,7 @@ Official Over-The-Air (OTA) update feed and build documentation for the customiz
 
 ---
 
-## ✨ Key ROM Highlights (`v1.2`)
+## ✨ Key ROM Highlights (`v1`)
 
 - **Multilingual & Localization**: 48 custom `Hyper3Lang_*` runtime resource overlays (`RRO`) for full system and HyperOS app localization.
 - **144 Hz Fluidity & Performance**:
@@ -78,7 +78,7 @@ Inside the ROM directory, use `Tools/ota_builder/build_ota.py`:
 ```bash
 export GITHUB_TOKEN="your_github_pat"
 python3 Tools/ota_builder/build_ota.py \
-  --from-rom-dir "/path/to/v1.2_Final_Hyper3" \
+  --from-rom-dir "/path/to/v1_Final_Hyper3" \
   --version v1.3 \
   --version-code 130 \
   --title "Xiaomi HyperOS 3 v1.3" \
